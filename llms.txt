@@ -1,0 +1,17 @@
+# Surfaceo
+
+> Open-source AI SEO, GEO and AEO agent toolkit. It audits websites for Google and AI search (ChatGPT, Perplexity, Gemini, AI Overviews), applies fixes to WordPress and static sites, tracks brand mentions and citations in AI answers, and turns GSC/GA4/Ahrefs/Semrush data into opportunities. Runs as a Claude Code plugin, an MCP server (15 tools) and a CLI. MIT licensed, by Yawar Abbas.
+
+## Docs
+
+- [README](https://github.com/yawarabbassss/surfaceo-ai-seo-agent#readme): install, commands, checks
+- [Use with ChatGPT, Claude, Cursor, Gemini CLI, Codex](https://github.com/yawarabbassss/surfaceo-ai-seo-agent/blob/main/docs/clients.md)
+- [GSC, GA4, Ahrefs, Semrush compatibility](https://github.com/yawarabbassss/surfaceo-ai-seo-agent/blob/main/docs/integrations.md)
+- [WordPress fix mode](https://github.com/yawarabbassss/surfaceo-ai-seo-agent/blob/main/docs/wordpress.md)
+
+## Skills
+
+- [Routing and rules](https://github.com/yawarabbassss/surfaceo-ai-seo-agent/blob/main/skills/surfaceo/SKILL.md)
+- [GEO](https://github.com/yawarabbassss/surfaceo-ai-seo-agent/blob/main/skills/geo/SKILL.md)
+- [AEO](https://github.com/yawarabbassss/surfaceo-ai-seo-agent/blob/main/skills/aeo/SKILL.md)
+- [Local SEO](https://github.com/yawarabbassss/surfaceo-ai-seo-agent/blob/main/skills/local-seo/SKILL.md)
