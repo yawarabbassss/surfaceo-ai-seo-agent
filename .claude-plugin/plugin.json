@@ -1,0 +1,14 @@
+{
+  "name": "surfaceo",
+  "version": "1.0.0",
+  "description": "Open-source AI SEO, GEO & AEO agent: full audits, one-click fixes (WordPress & static), local SEO, schema, AI visibility tracking across ChatGPT/Perplexity/Gemini, and GSC/GA4/Ahrefs/Semrush data insights.",
+  "author": {
+    "name": "Yawar Abbas",
+    "email": "yaawarabbass@gmail.com",
+    "url": "https://yawarabbas.co"
+  },
+  "homepage": "https://github.com/yawarabbassss/surfaceo-ai-seo-agent",
+  "repository": "https://github.com/yawarabbassss/surfaceo-ai-seo-agent",
+  "license": "MIT",
+  "keywords": ["seo", "geo", "aeo", "ai-seo", "seo-audit", "local-seo", "schema", "llms-txt", "ai-visibility", "mcp"]
+}

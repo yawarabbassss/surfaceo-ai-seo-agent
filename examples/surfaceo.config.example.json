@@ -1,0 +1,27 @@
+{
+  "branding": {
+    "agency_name": "Your Agency",
+    "logo_url": "https://youragency.com/logo.png",
+    "website": "https://youragency.com",
+    "contact_email": "hello@youragency.com",
+    "primary_color": "#0F3D2E",
+    "accent_color": "#1DBF73",
+    "light_color": "#D1FAE5",
+    "footer_note": "Prepared by Your Agency."
+  },
+  "clients": {
+    "acme-plumbing": {
+      "url": "https://acmeplumbing.example",
+      "business": { "name": "Acme Plumbing", "phone": "+1 512 555 0100", "areas": ["Austin", "Round Rock", "Pflugerville"] },
+      "competitors": [{ "name": "Rival Plumbing", "domain": "rivalplumbing.example" }],
+      "prompts": ["best plumber in Austin", "emergency plumber Austin open now", "how much does a water heater replacement cost in Austin"]
+    }
+  },
+  "proposal": {
+    "packages": [
+      { "name": "Foundations", "includes": "Fix all critical/high issues, schema, GBP alignment", "price": "<your price>" },
+      { "name": "Growth retainer", "includes": "Monthly content, AI visibility tracking, reporting", "price": "<your price>/mo" }
+    ]
+  },
+  "budget": { "max_api_calls_per_run": 60 }
+}

@@ -1,0 +1,28 @@
+# Copy to .github/workflows/seo-monitor.yml in YOUR site's repo.
+# Re-audits production after each deploy and weekly; fails the run when a new critical/high SEO issue appears.
+name: SEO monitor
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * 1"   # Mondays 03:17 UTC
+  deployment_status:
+
+jobs:
+  monitor:
+    if: github.event_name != 'deployment_status' || github.event.deployment_status.state == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "git+https://github.com/yawarabbassss/surfaceo-ai-seo-agent"
+      - name: Restore previous snapshots
+        uses: actions/cache@v4
+        with:
+          path: .surfaceo
+          key: surfaceo-${{ github.run_id }}
+          restore-keys: surfaceo-
+      - name: Audit and diff
+        run: surfaceo monitor run "${{ vars.SITE_URL }}" --format md -o seo-diff.md --fail-on-regression
+      - if: always()
+        run: cat seo-diff.md >> "$GITHUB_STEP_SUMMARY"

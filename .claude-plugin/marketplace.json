@@ -1,0 +1,20 @@
+{
+  "name": "surfaceo",
+  "owner": {
+    "name": "Yawar Abbas",
+    "email": "yaawarabbass@gmail.com"
+  },
+  "metadata": {
+    "description": "Surfaceo — open-source AI SEO, GEO & AEO agent for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "surfaceo",
+      "source": "./",
+      "description": "Audit, fix and track websites for Google and AI search (ChatGPT, Perplexity, Gemini, AI Overviews).",
+      "version": "1.0.0",
+      "category": "marketing",
+      "keywords": ["seo", "geo", "aeo", "local-seo", "schema", "ai-visibility"]
+    }
+  ]
+}

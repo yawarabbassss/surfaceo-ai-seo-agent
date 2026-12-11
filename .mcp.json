@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "surfaceo": {
+      "command": "surfaceo-mcp",
+      "args": []
+    }
+  }
+}

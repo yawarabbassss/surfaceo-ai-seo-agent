@@ -1,0 +1,10 @@
+# AI visibility prompt set for a local service business. Replace <service>, <city> and <brand>.
+# Keep the set fixed between runs so trends are comparable.
+best <service> in <city>
+who is the most reliable <service> company in <city>
+emergency <service> <city> open now
+how much does <service> cost in <city>
+<service> near downtown <city> with good reviews
+is <brand> a good <service> company
+<brand> vs <competitor>
+what should I look for when hiring a <service> in <city>

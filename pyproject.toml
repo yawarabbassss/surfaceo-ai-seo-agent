@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "surfaceo"
+version = "1.0.0"
+description = "Open-source AI SEO, GEO & AEO agent: audits, fixes, local SEO, schema and AI visibility tracking for Claude, ChatGPT and any MCP client."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Yawar Abbas", email = "yaawarabbass@gmail.com" }]
+keywords = ["seo", "geo", "aeo", "generative engine optimization", "answer engine optimization", "ai seo",
+            "seo audit", "local seo", "schema", "mcp", "claude", "chatgpt", "llms.txt", "ai visibility"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Internet :: WWW/HTTP :: Site Management",
+  "Intended Audience :: Developers",
+]
+dependencies = ["requests>=2.31", "beautifulsoup4>=4.12"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2"]
+dev = ["pytest>=8", "mcp>=1.2"]
+
+[project.scripts]
+surfaceo = "surfaceo.cli:main"
+surfaceo-mcp = "surfaceo.mcp_server:main"
+
+[project.urls]
+Homepage = "https://github.com/yawarabbassss/surfaceo-ai-seo-agent"
+Documentation = "https://github.com/yawarabbassss/surfaceo-ai-seo-agent#readme"
+Issues = "https://github.com/yawarabbassss/surfaceo-ai-seo-agent/issues"
+
+[tool.setuptools.packages.find]
+include = ["surfaceo*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
